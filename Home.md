@@ -3,10 +3,15 @@
 * we will use this to communicate instead of e-mail
 * click the "signup" link at the bottom of the page, use your @nyu.edu email address
 * use your preferred first name / last name
-* highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
+* highly recommended to get [the Windows / OSX desktop app]( https://slack.com/downloads/)
 
 2. [Download Unity](https://store.unity.com/download?ref=personal) (make sure it is version 2017.3) 
 
 3. [Download GitKraken](https://www.gitkraken.com/)
 
 4. Make a GitHub account 
+
+
+RESOURCES 
+[Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
+[Catlike Coding](http://catlikecoding.com/unity/tutorials/) 
