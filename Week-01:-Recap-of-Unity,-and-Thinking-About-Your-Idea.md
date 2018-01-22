@@ -5,12 +5,12 @@ _* Ex. walking around and interacting with objects (small thought bubble pops up
 _* Make sure task is specific enough (break it down into something completable if it’s too vague) _
 
 ## **ALSO:**
-* Join class slack
-* Create itch.io account
-* Create github account
-* Update to latest version of Unity (2017.3) 
-* Install GitKraken 
-* Join Trello 
+* Join [class slack(https://join.slack.com/t/spring18introgamedev/shared_invite/enQtMzAyMDIzMjE0MzQyLTE2ZWQxN2ZhMTM1ZGI4ZGMwN2RmNjc5NmQyZTQ1NmMxMmE0NzhlMDg5NGJkNWRiZDlhODljYjI4ODZkZTdmZDQ)
+* Join [Trello](https://trello.com/)
+* Create [itch.io account](https://itch.io/)
+* Create [github account](https://github.com/)
+* Update to [latest version of Unity (2017.3)](https://store.unity.com/products/unity-personal)
+* Install [GitKraken](https://www.gitkraken.com/)
 
 
 add WebGL builds below here:
