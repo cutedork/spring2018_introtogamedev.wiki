@@ -1,8 +1,8 @@
 ## **Homework (due Wednesday 1/31):**
-1. Start working on core interaction (make sure to experiment with different stuff, this is the only time you'll get to do it...) and _**upload a web build of core interaction to your itch.io account before class next week.**_
-2. Create a task list for gameplay prototype (decide on core interaction and then think about how you can break that interaction down into steps…)  
-_* Ex. walking around and interacting with objects (small thought bubble pops up when you hit space) _
-_* Make sure task is specific enough (break it down into something completable if it’s too vague) _
+1. Start working on core interaction (make sure to experiment with different stuff, this is the only time you'll get to do it) and _**upload a web build of core interaction to your itch.io account before class next week.**_
+2. Create a task list for gameplay prototype (decide on core interaction and then think about how you can break that interaction down into steps)  
+* Ex. walking around and interacting with objects (small thought bubble pops up when you hit space)
+* Make sure task is specific enough (break it down into something completable if it’s too vague)
 
 ## **ALSO:**
 * Join [class slack](https://join.slack.com/t/spring18introgamedev/shared_invite/enQtMzAyMDIzMjE0MzQyLTE2ZWQxN2ZhMTM1ZGI4ZGMwN2RmNjc5NmQyZTQ1NmMxMmE0NzhlMDg5NGJkNWRiZDlhODljYjI4ODZkZTdmZDQ)
