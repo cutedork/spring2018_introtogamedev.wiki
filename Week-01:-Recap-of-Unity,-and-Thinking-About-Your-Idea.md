@@ -5,7 +5,7 @@ _* Ex. walking around and interacting with objects (small thought bubble pops up
 _* Make sure task is specific enough (break it down into something completable if it’s too vague) _
 
 ## **ALSO:**
-* Join [class slack(https://join.slack.com/t/spring18introgamedev/shared_invite/enQtMzAyMDIzMjE0MzQyLTE2ZWQxN2ZhMTM1ZGI4ZGMwN2RmNjc5NmQyZTQ1NmMxMmE0NzhlMDg5NGJkNWRiZDlhODljYjI4ODZkZTdmZDQ)
+* Join [class slack](https://join.slack.com/t/spring18introgamedev/shared_invite/enQtMzAyMDIzMjE0MzQyLTE2ZWQxN2ZhMTM1ZGI4ZGMwN2RmNjc5NmQyZTQ1NmMxMmE0NzhlMDg5NGJkNWRiZDlhODljYjI4ODZkZTdmZDQ)
 * Join [Trello](https://trello.com/)
 * Create [itch.io account](https://itch.io/)
 * Create [github account](https://github.com/)
