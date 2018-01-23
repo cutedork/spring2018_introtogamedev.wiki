@@ -6,6 +6,9 @@
 * highly recommended to get [the Windows / OSX desktop app]( https://slack.com/downloads/)
 
 2. [Download Unity](https://store.unity.com/download?ref=personal) (make sure it is version 2017.3) 
+    **ALSO BE SURE TO INSTALL THE WEBGL BUILD TARGET (it looks like this):**
+
+    ![](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
 
 3. [Download GitKraken](https://www.gitkraken.com/)
 
