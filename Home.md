@@ -12,7 +12,7 @@
 4. Make a GitHub account 
 
 
-**RESOURCES **
+## RESOURCES
 
 [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
 
