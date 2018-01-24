@@ -14,6 +14,7 @@
 
 4. Make a GitHub account 
 5. [Make itch.io account](https://itch.io/)
+6. [Make Trello](https://trello.com/)
 
 
 ## RESOURCES
