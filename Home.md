@@ -13,8 +13,8 @@
 3. [Download GitKraken](https://www.gitkraken.com/)
 
 4. Make a GitHub account 
-5. [Make itch.io account](https://itch.io/)
-6. [Make Trello](https://trello.com/)
+5. [Make an itch.io account](https://itch.io/)
+6. [Join Trello](https://trello.com/)
 
 
 ## RESOURCES
