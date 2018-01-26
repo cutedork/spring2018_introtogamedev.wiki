@@ -20,5 +20,5 @@
 Jenny
 Project Backlog: https://trello.com/b/4bDlQ0pw/spagadoo-game-backlog
 
-Itch.io link: 
+Itch.io link: https://q_dork.itch.io/week-01-gameplay-prototype
 
