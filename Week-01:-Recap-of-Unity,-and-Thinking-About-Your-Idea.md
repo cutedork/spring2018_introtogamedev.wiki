@@ -19,5 +19,5 @@
 ## add WebGL builds & backlogs below here:
 **Jenny**
 * Project Backlog: https://trello.com/b/4bDlQ0pw/spagadoo-game-backlog
-* Itch.io link: https://q_dork.itch.io/week-01-gameplay-prototype
+* Itch.io: https://q_dork.itch.io/week-01-gameplay-prototype
 * Devlog: https://spagadoogame.tumblr.com/
