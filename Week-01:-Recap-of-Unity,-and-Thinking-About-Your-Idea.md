@@ -21,3 +21,7 @@
 * Project Backlog: https://trello.com/b/4bDlQ0pw/spagadoo-game-backlog
 * Itch.io: https://q_dork.itch.io/week-01-gameplay-prototype
 * Devlog: https://spagadoogame.tumblr.com/
+
+**Jeremy**
+* Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
+* Itch.io: https://mejg.itch.io/noodleolympics
