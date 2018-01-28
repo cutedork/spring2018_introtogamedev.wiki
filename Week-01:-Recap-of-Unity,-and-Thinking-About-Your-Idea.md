@@ -25,3 +25,7 @@
 **Jeremy**
 * Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
 * Itch.io: https://mejg.itch.io/noodleolympics
+
+**Tina**
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* Itch.io: https://phantomj.itch.io/week01-gameplay-prototype
