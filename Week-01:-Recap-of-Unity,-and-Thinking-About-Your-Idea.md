@@ -29,3 +29,4 @@
 **Tina**
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * Itch.io: https://phantomj.itch.io/week01-gameplay-prototype
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
