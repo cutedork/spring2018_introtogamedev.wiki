@@ -31,3 +31,8 @@
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * Itch.io: https://phantomj.itch.io/week01-gameplay-prototype
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ren** 
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Itch.io: 
+* Devlog: https://rengamelog.tumblr.com/
