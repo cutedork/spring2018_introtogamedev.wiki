@@ -34,7 +34,7 @@
 
 **Ren** 
 * Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
-* Itch.io: 
+* Itch.io: https://kreetin7.itch.io/lexs-path-prototype1
 * Devlog: https://rengamelog.tumblr.com/
 
 **McKay**
