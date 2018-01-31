@@ -58,3 +58,7 @@
 **Arthur**
 * Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
 * Itch.io: https://applecranberry.itch.io/new-music-game-build-1
+
+**Logan**
+*Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+*Itch.io: https://salty68.itch.io/tetris-thing
