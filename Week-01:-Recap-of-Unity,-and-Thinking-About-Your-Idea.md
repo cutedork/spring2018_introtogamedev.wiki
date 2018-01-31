@@ -54,3 +54,7 @@
 **Zaiyun**
 * Backlog: https://linzaiyun.itch.io/subwaykiller
 * Itch.io: https://zayzizzurp.itch.io/game-dev-spring-18-week-01
+
+**Arthur**
+* Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+* Itch.io: https://applecranberry.itch.io/new-music-game-build-1
