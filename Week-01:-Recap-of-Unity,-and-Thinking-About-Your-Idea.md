@@ -39,7 +39,7 @@
 
 **McKay**
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
-* Itch.io: Houston, we had a problem
+* Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-week1
 * Devlog: https://mckaygiller.tumblr.com/
 
 **Stin**
