@@ -47,4 +47,6 @@
 * Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
 * Devlog: https://hourglasscollapsegame.tumblr.com/
 
-
+**Isiah**
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Itch.io: https://zayzizzurp.itch.io/game-dev-spring-18-week-01
