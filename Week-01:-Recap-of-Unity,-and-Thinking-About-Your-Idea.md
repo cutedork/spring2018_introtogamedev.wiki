@@ -65,3 +65,4 @@
 
 **Ajali**
 * Backlog: https://trello.com/b/elptOODk/herberts-adventures
+* Itch.io: https://ajalizuri.itch.io/herbert-prototype
