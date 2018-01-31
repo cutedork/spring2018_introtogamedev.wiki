@@ -42,3 +42,9 @@
 * Itch.io: Houston, we had a problem
 * Devlog: https://mckaygiller.tumblr.com/
 
+**Stin**
+* Backlog: https://trello.com/b/LmxlJy0s/hourglass
+* Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
+* Devlog: https://hourglasscollapsegame.tumblr.com/
+
+
