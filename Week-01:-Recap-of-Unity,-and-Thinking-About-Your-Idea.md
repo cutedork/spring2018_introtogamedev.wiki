@@ -52,7 +52,7 @@
 * Itch.io: https://zayzizzurp.itch.io/game-dev-spring-18-week-01
 
 **Zaiyun**
-* Backlog: https://linzaiyun.itch.io/subwaykiller
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
 * Itch.io: https://zayzizzurp.itch.io/game-dev-spring-18-week-01
 
 **Arthur**
