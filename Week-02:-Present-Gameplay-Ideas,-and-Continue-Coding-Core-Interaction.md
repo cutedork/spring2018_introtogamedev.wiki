@@ -4,3 +4,8 @@
 3. **Add GitHub repo.**
 
 ## add WebGL builds, GitHub repos, & backlogs below here:
+
+**Arthur**
+*Game (itch.io): https://applecranberry.itch.io/new-music-game
+*Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+*GitHub repo: https://github.com/ArthurCampbell/New-Music-Game
