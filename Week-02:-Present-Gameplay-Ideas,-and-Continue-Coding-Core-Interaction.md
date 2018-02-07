@@ -27,3 +27,8 @@
 * Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com 
+
+**Isiah**
+* Game (itch.io): Cannot upload because my current build has coding errors :( 
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Github repo: https://github.com/ZayZizzurp/BounceAdventure
