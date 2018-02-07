@@ -15,3 +15,9 @@
 *Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
 *GitHub repo: https://github.com/apollo2ares/learnbydoing
 *devlog: https://mckaygiller.tumblr.com/
+
+**Tina**
+* Game (itch.io): https://phantomj.itch.io/coin-madness-version2
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* GitHub repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
