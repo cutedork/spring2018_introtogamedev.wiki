@@ -48,3 +48,8 @@
 * Backlog: https://trello.com/b/LmxlJy0s/hourglass
 * Github repo: https://github.com/kel454/HourglassCollapseGame
 * Devlog: https://hourglasscollapsegame.tumblr.com/
+
+**Zaiyun**
+* Game (itch.io): https://linzaiyun.itch.io/subwaykiller
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Github repo: https://github.com/linzaiyun/subway
