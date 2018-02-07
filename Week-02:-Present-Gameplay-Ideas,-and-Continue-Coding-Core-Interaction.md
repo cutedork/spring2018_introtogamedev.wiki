@@ -11,10 +11,10 @@
 * GitHub repo: https://github.com/ArthurCampbell/New-Music-Game
 
 **McKay**
-*Game (itch.io): https://mckaygiller.itch.io/kids-learn-by-doing-week-2
-*Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
-*GitHub repo: https://github.com/apollo2ares/learnbydoing
-*devlog: https://mckaygiller.tumblr.com/
+* Game (itch.io): https://mckaygiller.itch.io/kids-learn-by-doing-week-2
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* GitHub repo: https://github.com/apollo2ares/learnbydoing
+* devlog: https://mckaygiller.tumblr.com/
 
 **Tina**
 * Game (itch.io): https://phantomj.itch.io/coin-madness-version2
