@@ -39,6 +39,6 @@
 * Github repo: https://github.com/salty58/Tetris-Thing
 
 **Ajali**
-* Game (itch.io):
+* Game (itch.io): https://ajalizuri.itch.io/herbert-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-adventures
-*Github repo: 
+* Github repo: 
