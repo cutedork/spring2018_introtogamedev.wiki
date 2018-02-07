@@ -21,3 +21,9 @@
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * GitHub repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ren**
+* Game (itch.io): https://kreetin7.itch.io/lexs-path-prototype-2
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rengamelog.tumblr.com 
