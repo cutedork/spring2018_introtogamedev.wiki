@@ -32,3 +32,8 @@
 * Game (itch.io): Cannot upload because my current build has coding errors :( 
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github repo: https://github.com/ZayZizzurp/BounceAdventure
+
+**Logan**
+* Game (itch.io): https://salty68.itch.io/tetris-thing
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github repo: 
