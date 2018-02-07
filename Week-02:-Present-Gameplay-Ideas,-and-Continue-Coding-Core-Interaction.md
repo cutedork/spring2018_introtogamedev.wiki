@@ -41,4 +41,4 @@
 **Ajali**
 * Game (itch.io): https://ajalizuri.itch.io/herbert-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-adventures
-* Github repo: 
+* Github repo: https://github.com/azh225/herbertprototype
