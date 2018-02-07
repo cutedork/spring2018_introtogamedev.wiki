@@ -36,4 +36,4 @@
 **Logan**
 * Game (itch.io): https://salty68.itch.io/tetris-thing
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
-* Github repo: 
+* Github repo: https://github.com/salty58/Tetris-Thing
