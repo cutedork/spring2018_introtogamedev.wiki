@@ -52,10 +52,4 @@
 **Zaiyun**
 * Game (itch.io): https://linzaiyun.itch.io/subwaykiller
 * Backlog: https://trello.com/b/vk59alf1/subwaykiller
-* Github repo: https://github.com/linzaiyun/subway
-
-**Jeremy**
-* Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
-* Itch.io: https://mejg.itch.io/noodleolympics
-* Devlog: https://jeremy-mejg.tumblr.com/
-* Github: https://github.com/mejg/Noodle-Olympics
+* Github repo:https://github.com/linzaiyun/subway-
