@@ -1,17 +1,21 @@
 [game feel exercise](http://www.foddy.net/mariojumps/)
-JUMP 1: LINEAR 
+### JUMP 1: LINEAR 
 * Moves up and comes directly back down at the same speed → Linear
 * Set height
-JUMP 2
-There’s a bit more of a physics component to it 
-Affected by gravity
-JUMP 3
-His height is proportional to the total time you hold the key down for any number of key presses 
-You can’t make him go back up once he’s on his way down 
-This is what makes it different from a double jump 
-JUMP 4
-Also proportional, but you can also press it once 
-Mario actually uses jump 4 in the game
+### JUMP 2: SIMPLE GRAVITY 
+* There’s a bit more of a physics component to it 
+* Affected by gravity
+* looks and feels better but still not proportional 
+###JUMP 3: PROPORTIONAL JUMP 
+* His height is proportional to the total time you hold the key down for any number of key presses 
+* You can’t make him go back up once he’s on his way down (This is what makes it different from a double jump) 
+* The idea here is the player has more control, but notice that his style of motion isn't good--it's more like a jetpack
+###JUMP 4: ACTUAL JUMP FROM MARIO 
+* Also proportional, but you can also press it once 
+* Mario actually uses jump 4 in the game
+* Uses a period of reverse gravity after an intial burst of speed 
+* Not realistic (at all) but proportional and feels good. 
+* Not everything should be realistic, things liek this probably need to be arrived at by experimentation (this is super important!!!) 
 There’s a period of reverse gravity right after the initial burst of speed 
 JUMP 5
 Crouch animation 
