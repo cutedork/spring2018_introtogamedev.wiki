@@ -48,3 +48,11 @@ There’s a period of reverse gravity right after the initial burst of speed
 3. Add GitHub repo.
 4. Read [In Praise of Sticky Friction](https://kotaku.com/5558166/in-praise-of-sticky-friction) and use at least 2 keywords from **THE FRICTIONARY** to describe how you want one particular aspect of your game to feel. Add a 100-ish word response below
 
+**Jeremy**
+* Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
+* Itch.io: https://mejg.itch.io/noodleolympics
+* Devlog: https://jeremy-mejg.tumblr.com/
+* Github: https://github.com/mejg/Noodle-Olympics
+Jerky friction is the only way to make the snakes in Noodle Olympics feel alive. When a player mashes the input keys, the snake should wiggle in a distinctly snake-like way and then spring back into place. 100% of the time, the snake should not actually listen 100% to what you’re telling it to do, even though the physics are deterministic.
+
+Crunch is what you should feel when you bite another snake in Noodle Fight. The injured segment should persist just long enough to resist the unstoppable force of your powerful snake-jaws before it pops out of existence in a shower of blood. Hopefully this will be fulfilled by giving the weaker segments significantly less health, so that they “pop” easier.
