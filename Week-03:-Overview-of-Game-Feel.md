@@ -53,6 +53,7 @@ There’s a period of reverse gravity right after the initial burst of speed
 * Itch.io: https://mejg.itch.io/noodleolympics
 * Devlog: https://jeremy-mejg.tumblr.com/
 * Github: https://github.com/mejg/Noodle-Olympics
+
 Jerky friction is the only way to make the snakes in Noodle Olympics feel alive. When a player mashes the input keys, the snake should wiggle in a distinctly snake-like way and then spring back into place. 100% of the time, the snake should not actually listen 100% to what you’re telling it to do, even though the physics are deterministic.
 
 Crunch is what you should feel when you bite another snake in Noodle Fight. The injured segment should persist just long enough to resist the unstoppable force of your powerful snake-jaws before it pops out of existence in a shower of blood. Hopefully this will be fulfilled by giving the weaker segments significantly less health, so that they “pop” easier.
