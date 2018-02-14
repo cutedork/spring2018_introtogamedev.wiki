@@ -97,3 +97,13 @@ Velcro friction also works, considering a lot of the game is about moving your c
 Right now, the biggest friction in my game is probably soupy friction. And while that isn't classified as a "good" swish friction It's what is most present in my game. Right now when you interact with the player, you pull back on the screen, and he launches away. His movement is a bit slippery as if he is sliding down a water slide. This isn't really the feel I want. I envision a pinball-like friction in my game, where the player blasts off wherever you send it.
 
 Another friction that is encountered frequently in my game is crunch. This is found when running into enemies. One hit and instant death. I'm unsure if I want to keep enemies like this. Instead of changing it, I could always add another enemy type in order to add more flavor to my game.
+
+**Logan**
+
+* Itch.io: https://salty68.itch.io/tetris-thing
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+*Github Repo: https://github.com/salty58/Tetris-Thing
+
+Chunky is definitely how I would describe the game right now. Right now it's like climbing up a waterfall when placing down tetris platforms to make it to the end point. I'm hoping that obstacles will help enhance that challenge. Right now my best bet is to make the game feel a bit more challenging so it can feel real chunky.
+
+Snappy would be when the tetris piece freezes in place. It's nothing spectacular, and it basically happens immediately. I was hoping to add this mechanic that would make the platform slowly disappear over time, though I'm a little nervous that it would take away the snappy friction.
