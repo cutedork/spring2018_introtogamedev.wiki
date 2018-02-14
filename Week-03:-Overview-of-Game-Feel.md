@@ -56,7 +56,7 @@ There’s a period of reverse gravity right after the initial burst of speed
 
 Jerky friction is the only way to make the snakes in Noodle Olympics feel alive. When a player mashes the input keys, the snake should wiggle in a distinctly snake-like way and then spring back into place. 100% of the time, the snake should not actually listen 100% to what you’re telling it to do, even though the physics are deterministic.
 
-Crunch is what you should feel when you bite another snake in Noodle Fight. The injured segment should persist just long enough to resist the unstoppable force of your powerful snake-jaws before it pops out of existence in a shower of blood. Hopefully this will be fulfilled by giving the weaker segments significantly less health, so that they crunch easier.
+Crunch is what you should feel when you bite another snake in Noodle Fight. The injured segment should persist just long enough to resist the unstoppable horse of your powerful snake-jaws before it pops out of existence in a shower of blood. Hopefully this will be fulfilled by giving the weaker segments significantly less health, so that they crunch easier.
 
 **McKay**
 *Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
@@ -75,7 +75,7 @@ I think the best friction word to describe my game would be chunky. I purposeful
 
 Swish when player is chasing the coin. Right now the chasing feels a bit juicy (both the coins and the player moves too fast and fluent). It should feel more sticky - partly by adjusting how the movement control works. The player should probably slow down and take time to predict the route of coins instead of moving restlessly without thinking.
 
-Velcro when a player hit the other player. This should be an instance when a player affects his competitor’s movement for a moment and has the chance to push him into the enemy. Hopefully this will be realized by adjusting how much force will be added to the competitor and the competitor’s linear/angular drag.
+Velcro when a player hit the other player. This should be an instance when a player affects his competitor’s movement for a moment and has the chance to push him into the enemy. Hopefully this will be realized by adjusting how much horse will be added to the competitor and the competitor’s linear/angular drag.
 
 **Ren**
 
@@ -107,3 +107,10 @@ Another friction that is encountered frequently in my game is crunch. This is fo
 Chunky is definitely how I would describe the game right now. Right now it's like climbing up a waterfall when placing down tetris platforms to make it to the end point. I'm hoping that obstacles will help enhance that challenge. Right now my best bet is to make the game feel a bit more challenging so it can feel real chunky.
 
 Snappy would be when the tetris piece freezes in place. It's nothing spectacular, and it basically happens immediately. I was hoping to add this mechanic that would make the platform slowly disappear over time, though I'm a little nervous that it would take away the snappy friction.
+
+**Arthur**
+* Itch.io: https://applecranberry.itch.io/new-music-game
+* Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+* Githup Repo: https://github.com/ArthurCampbell/New-Music-Game
+
+A lot of the frictions in The Frictionary are points of emphasis, or pause, or some kind of disruption to the action. Maybe it’s just the way they’re described. I don’t want there to be a whole lot of disruption in my game, because i don’t want to either overstate each note with emphasis or make each note feel like an effort to play. Having said that, I think there could be a little stick when completing levels -- to add to a sort of “yay!” feeling at the end. I also found the “crispy” friction interesting -- I think if I could make just doodling around with the squares feel softly crispy that might be a good addition to the game: “Delicious . . . and spontaneous, though at the same time . . . meaningful and soothing”
