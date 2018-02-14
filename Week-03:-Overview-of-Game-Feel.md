@@ -87,3 +87,13 @@ Velcro when a player hit the other player. This should be an instance when a pla
 Electricity makes the most sense, considering the entire game is about building something and then moving across it. In most of my levels, if you build them right, you get to a point where you can hold down the D button and just fly across the screen to the goal. It's actually entertaining when you do it right (even if you shoot the moon). 
 
 Velcro friction also works, considering a lot of the game is about moving your character across another set of moveable (or moving) objects. There's the moments when the character hits a platform and stops, when you hit a moving platform and you stop but the platform continues on, etc etc.
+
+**Isiah**
+
+* Itch.io: https://zayzizzurp.itch.io/bounce-adventure-week-03-
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Githup Repo: https://github.com/ZayZizzurp/BounceAdventure
+
+Right now, the biggest friction in my game is probably soupy friction. And while that isn't classified as a "good" swish friction It's what is most present in my game. Right now when you interact with the player, you pull back on the screen, and he launches away. His movement is a bit slippery as if he is sliding down a water slide. This isn't really the feel I want. I envision a pinball-like friction in my game, where the player blasts off wherever you send it.
+
+Another friction that is encountered frequently in my game is crunch. This is found when running into enemies. One hit and instant death. I'm unsure if I want to keep enemies like this. Instead of changing it, I could always add another enemy type in order to add more flavor to my game.
