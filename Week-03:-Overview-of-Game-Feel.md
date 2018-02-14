@@ -114,3 +114,11 @@ Snappy would be when the tetris piece freezes in place. It's nothing spectacular
 * Githup Repo: https://github.com/ArthurCampbell/New-Music-Game
 
 A lot of the frictions in The Frictionary are points of emphasis, or pause, or some kind of disruption to the action. Maybe it’s just the way they’re described. I don’t want there to be a whole lot of disruption in my game, because i don’t want to either overstate each note with emphasis or make each note feel like an effort to play. Having said that, I think there could be a little stick when completing levels -- to add to a sort of “yay!” feeling at the end. I also found the “crispy” friction interesting -- I think if I could make just doodling around with the squares feel softly crispy that might be a good addition to the game: “Delicious . . . and spontaneous, though at the same time . . . meaningful and soothing”
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subwaykiller
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Githup Repo: https://github.com/linzaiyun/subway-
+ Right now the friction in my game is mainly used by the passengers. After player push space bar, they will be kicked away. I think "Clicky" is the word to describe this kind of friction. Because it only happens after you kick. 
+Another word for it is probably soupy, the passenger after kicked will kind of glide on the platform. So that is may be the soupiness of the friction
+
