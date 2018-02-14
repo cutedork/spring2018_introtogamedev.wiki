@@ -65,3 +65,14 @@ Crunch is what you should feel when you bite another snake in Noodle Fight. The 
 *Github: https://github.com/apollo2ares/learnbydoing
 
 I think the best friction word to describe my game would be chunky. I purposefully don't want there to be any sort of attack, so sticky friction is probably not the way to go. And, since I'm making a platformer, I want every action and move to be earned - which totally fits under chunky. It's hard to exactly figure out how to accomplish that chunky friction, but I'm hoping one way I can do it is in the actual movements. My game used to be very soupy, and it probably is too soupy still, but I've definitely made some progress towards chunky. Here's hoping I can continue to make that progress!
+
+**Tina**
+
+* Game (itch.io): https://phantomj.itch.io/gameplay-week3
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* GitHub repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+Swish when player is chasing the coin. Right now the chasing feels a bit juicy (both the coins and the player moves too fast and fluent). It should feel more sticky - partly by adjusting how the movement control works. The player should probably slow down and take time to predict the route of coins instead of moving restlessly without thinking.
+
+Velcro when a player hit the other player. This should be an instance when a player affects his competitor’s movement for a moment and has the chance to push him into the enemy. Hopefully this will be realized by adjusting how much force will be added to the competitor and the competitor’s linear/angular drag.
