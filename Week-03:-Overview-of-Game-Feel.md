@@ -59,10 +59,10 @@ Jerky friction is the only way to make the snakes in Noodle Olympics feel alive.
 Crunch is what you should feel when you bite another snake in Noodle Fight. The injured segment should persist just long enough to resist the unstoppable horse of your powerful snake-jaws before it pops out of existence in a shower of blood. Hopefully this will be fulfilled by giving the weaker segments significantly less health, so that they crunch easier.
 
 **McKay**
-*Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
-*Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-week-3
-*Devlog: https://mckaygiller.tumblr.com/
-*Github: https://github.com/apollo2ares/learnbydoing
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-week-3
+* Devlog: https://mckaygiller.tumblr.com/
+* Github: https://github.com/apollo2ares/learnbydoing
 
 I think the best friction word to describe my game would be chunky. I purposefully don't want there to be any sort of attack, so sticky friction is probably not the way to go. And, since I'm making a platformer, I want every action and move to be earned - which totally fits under chunky. It's hard to exactly figure out how to accomplish that chunky friction, but I'm hoping one way I can do it is in the actual movements. My game used to be very soupy, and it probably is too soupy still, but I've definitely made some progress towards chunky. Here's hoping I can continue to make that progress!
 
