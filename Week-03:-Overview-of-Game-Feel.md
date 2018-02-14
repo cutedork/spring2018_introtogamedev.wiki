@@ -76,3 +76,14 @@ I think the best friction word to describe my game would be chunky. I purposeful
 Swish when player is chasing the coin. Right now the chasing feels a bit juicy (both the coins and the player moves too fast and fluent). It should feel more sticky - partly by adjusting how the movement control works. The player should probably slow down and take time to predict the route of coins instead of moving restlessly without thinking.
 
 Velcro when a player hit the other player. This should be an instance when a player affects his competitor’s movement for a moment and has the chance to push him into the enemy. Hopefully this will be realized by adjusting how much force will be added to the competitor and the competitor’s linear/angular drag.
+
+**Ren**
+
+* Game (itch.io): https://kreetin7.itch.io/lexs-path-prototype-3
+* backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* github repo: https://github.com/kreetin7/Lex-Path
+* devlog: https://rengamelog.tumblr.com 
+
+Electricity makes the most sense, considering the entire game is about building something and then moving across it. In most of my levels, if you build them right, you get to a point where you can hold down the D button and just fly across the screen to the goal. It's actually entertaining when you do it right (even if you shoot the moon). 
+
+Velcro friction also works, considering a lot of the game is about moving your character across another set of moveable (or moving) objects. There's the moments when the character hits a platform and stops, when you hit a moving platform and you stop but the platform continues on, etc etc.
