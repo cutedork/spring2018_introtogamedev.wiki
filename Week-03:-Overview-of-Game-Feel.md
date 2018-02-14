@@ -102,7 +102,7 @@ Another friction that is encountered frequently in my game is crunch. This is fo
 
 * Itch.io: https://salty68.itch.io/tetris-thing
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
-*Github Repo: https://github.com/salty58/Tetris-Thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
 
 Chunky is definitely how I would describe the game right now. Right now it's like climbing up a waterfall when placing down tetris platforms to make it to the end point. I'm hoping that obstacles will help enhance that challenge. Right now my best bet is to make the game feel a bit more challenging so it can feel real chunky.
 
