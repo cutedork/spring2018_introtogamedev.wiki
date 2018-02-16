@@ -122,3 +122,10 @@ A lot of the frictions in The Frictionary are points of emphasis, or pause, or s
  Right now the friction in my game is mainly used by the passengers. After player push space bar, they will be kicked away. I think "Clicky" is the word to describe this kind of friction. Because it only happens after you kick. 
 Another word for it is probably soupy, the passenger after kicked will kind of glide on the platform. So that is may be the soupiness of the friction
 
+**Ajali** 
+* Itch.io: https://she-minty.itch.io/herbert-prototype (it doesn't work on itch.io for some reason... again... but works on Unity...) 
+* Backlog: https://trello.com/b/elptOODk/herberts-adventures
+* Githup Repo: https://github.com/azh225/herbertprototype
+
+Right now I think my game mostly leans towards the "Snappy" side with maybe a bit of "Chunky"? Currently, I have 'X' set to attack, and the enemy instantly gets destroyed, which I guess is pretty snappy. At the same time the only way for this to happen is for you to charge at the enemy with X held down, so maybe there's some crunch there. For the most part I think I'm kind of okay with this feeling, but I may try to experiment with other ways in which I could handle interactions with the enemies that might feel better.  
+
