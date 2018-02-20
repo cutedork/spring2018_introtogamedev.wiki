@@ -1,6 +1,6 @@
 ### Homework (due Wednesday 2/21):
 
-1. Continue working on gameplay prototype and upload a web build of gameplay prototype to your itch.io account before class next week. (Gameplay prototype will be due in 1) 
+1. Continue working on gameplay prototype and upload a web build of gameplay prototype to your itch.io account before class next week.
 2. Update project backlog.
 3. Add GitHub repo.
 4. **Install Adobe Photoshop**
