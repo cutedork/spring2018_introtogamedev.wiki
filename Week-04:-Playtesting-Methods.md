@@ -3,7 +3,7 @@
 1. Continue working on gameplay prototype and upload a web build of gameplay prototype to your itch.io account before class next week. (Gameplay prototype will be due in 1) 
 2. Update project backlog.
 3. Add GitHub repo.
-4. **Install Adobe Photoshop **
+4. **Install Adobe Photoshop**
 
 ### MAJOR ASSIGNMENT #1 DUE NEXT WEEK 
 
