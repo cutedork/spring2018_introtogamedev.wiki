@@ -52,3 +52,8 @@ Gameplay Prototypes will be graded on:
 * Itch.io: https://mejg.itch.io/noodleolympics
 * Devlog: https://jeremy-mejg.tumblr.com/
 * Github: https://github.com/mejg/Noodle-Olympics
+
+**Ajali**
+* Backlog: https://trello.com/b/elptOODk/herberts-adventures
+* Itch.io: https://she-minty.itch.io/herbert-prototype
+* Github: https://github.com/azh225/herbertprototype
