@@ -60,7 +60,7 @@ Gameplay Prototypes will be graded on:
 
 **Stin**
 * Backlog: https://trello.com/b/LmxlJy0s/hourglass
-* Itch.io: 
+* Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
 * Github: https://github.com/kel454/HourglassCollapseGame
 * Devlog: https://hourglasscollapsegame.tumblr.com/
 
