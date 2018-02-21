@@ -12,3 +12,8 @@ Gameplay Prototypes will be graded on:
 * **Feel**: has the student created a strong sense of engagement in the player and harnessed established rules-of-thumb to make a game that feels smooth and seamless? 
 * **Creativity**: does the project show innovation and uniqueness? Does it show a creative imagination that does not solve the given design problem in an ordinary way? 
 * **Scope**: did the student constrain the limits of the project in such a way that it can be considered “finished”?  
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subwaykiller
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Githup Repo: https://github.com/linzaiyun/subway-
