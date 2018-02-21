@@ -23,3 +23,8 @@ Gameplay Prototypes will be graded on:
 * Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rensgamelog.tumblr.com 
+
+**Logan**
+* Itch.io: https://salty68.itch.io/tetris-thing
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
