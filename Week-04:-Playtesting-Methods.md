@@ -45,3 +45,9 @@ Gameplay Prototypes will be graded on:
 * Itch.io: https://zayzizzurp.itch.io/bounce-adventure-v04
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github repo: https://github.com/ZayZizzurp/BounceAdventure
+
+**Jeremy**
+* Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
+* Itch.io: https://mejg.itch.io/noodleolympics
+* Devlog: https://jeremy-mejg.tumblr.com/
+* Github: https://github.com/mejg/Noodle-Olympics
