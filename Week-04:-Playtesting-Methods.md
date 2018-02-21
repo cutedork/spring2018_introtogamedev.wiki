@@ -57,3 +57,9 @@ Gameplay Prototypes will be graded on:
 * Backlog: https://trello.com/b/elptOODk/herberts-adventures
 * Itch.io: https://she-minty.itch.io/herbert-prototype
 * Github: https://github.com/azh225/herbertprototype
+
+**Stin**
+* Backlog: https://trello.com/b/LmxlJy0s/hourglass
+* Itch.io: 
+* Github: 
+* Devlog: https://hourglasscollapsegame.tumblr.com/
