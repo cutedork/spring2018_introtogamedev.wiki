@@ -28,3 +28,9 @@ Gameplay Prototypes will be graded on:
 * Itch.io: https://salty68.itch.io/tetris-thing
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**Tina**
+* Itch.io: https://phantomj.itch.io/prototype-week4
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
