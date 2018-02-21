@@ -63,3 +63,8 @@ Gameplay Prototypes will be graded on:
 * Itch.io: 
 * Github: https://github.com/kel454/HourglassCollapseGame
 * Devlog: https://hourglasscollapsegame.tumblr.com/
+
+**Arthur**
+* Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+* Itch.io: https://applecranberry.itch.io/new-music-game
+* Github: https://github.com/ArthurCampbell/New-Music-Game
