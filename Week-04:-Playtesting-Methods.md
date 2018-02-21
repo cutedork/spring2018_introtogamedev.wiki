@@ -17,3 +17,9 @@ Gameplay Prototypes will be graded on:
 * Itch.io: https://linzaiyun.itch.io/subwaykiller
 * Backlog: https://trello.com/b/vk59alf1/subwaykiller
 * Githup Repo: https://github.com/linzaiyun/subway-
+
+**Ren**
+* Itch.io: https://kreetin7.itch.io/lexs-path-prototype-4
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rensgamelog.tumblr.com 
