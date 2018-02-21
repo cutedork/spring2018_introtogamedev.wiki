@@ -34,3 +34,9 @@ Gameplay Prototypes will be graded on:
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**McKay**
+* Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-week-4
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Github repo: https://github.com/apollo2ares/learnbydoing
+* Devlog: https://mckaygiller.tumblr.com/
