@@ -16,3 +16,9 @@ Please also include your answers to the following questions (around 100 words pe
 Next Wednesday, you will be giving presentations (somewhat more formal check-ins).
 
 Please make sure your Github and project backlog are up to date. 
+
+** Tina **
+* Project: https://phantomj.itch.io/milestone-1-gameplay-prototype
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* Github: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
