@@ -75,5 +75,5 @@ The most challenging part is coding. The first week is the toughest week, I just
 
 **Jeremy**
 * Backlog: https://trello.com/b/xYV5T8vG/noodle-olympics-intro-game-dev-2018
-* Itch.io: https://mejg.itch.io/noodleolympics
+* Itch.io: https://mejg.itch.io/milestone-1
 * Github: https://github.com/mejg/Noodle-Olympics
