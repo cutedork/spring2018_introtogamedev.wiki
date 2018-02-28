@@ -40,3 +40,12 @@ Other Responses:
 The design goals of my game were to do something a bit different for myself – start with an art style and come up with a game from that, as well as focus on a narrative. I knew I loved platformers and I knew I wanted to make a game with the art style of a little kid, since I love kids and that art style seems feasible for me. I decided to focus on trying to incorporate themes into mechanics, which I did with confusion, through fake platforms, loss, through enemies that restart you, and hope through moving platforms that lift you up.
 
 The most challenging design problem was trying to get the camera to work the way that I wanted it to. I really like the way the camera works in the Megaman games, specifically the way the camera moves into another self contained room and the player pauses. Luckily, Jenny and Chris helped me figure out different problems with it, so thank you guys so much. In the end, I gave the camera box colliders on the edge of the range of the camera. This bug would occur where the camera would bounce between two points if the player hit the edge of the camera while the camera was moving. I fixed this by limiting the player’s movement, and by instantiating new doors.
+
+**Isiah**
+* Itch.io: https://zayzizzurp.itch.io/milestone-1-gameplay-prototype
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Github Repo: https://github.com/ZayZizzurp/BounceAdventure 
+
+The design goals of my game were to create a fun, bite-sized game that could be digestible for players of all ages. I wanted to create something very accessible, and I feel like I have done that with Bounce Adventure. the controls are simple, the concept is straight-forward, and it is very easy to pick up and play. I've had a few friends tell me that my game would feel right at home on a smart device, and that has got me thinking about developing for mobile platforms. The idea seems fun!
+
+One of the most challenging design problems I had was developing the trajectory line for the player. This was an idea I knew I had to implement since day one, yet I consistently had trouble with it. at first, I was intimidated by the prospect because I had to use a line renderer, a component in Unity I had never touched in the past. Secondly, this feature would require a lot of code, so I was already even more scared. However, after a veyr long and winding development process, Chris helped me to implement the feature into Bounce Adventure. I felt like accomplishing that was a huge goal for me.
