@@ -29,6 +29,11 @@ Please make sure your Github and project backlog are up to date.
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com/
 
+The original design goal of Lex’s Path was to create a platformer that my little sister could play, and that is not what this prototype is. The goal changed into creating a puzzle game with platformer elements and slowly became a game more in the challenging subgenre. This is executed by placing more walls, or walls in more strategic places, coming up with multiple ways to get from one end to the other, and taking away stability over time by giving you less normal pieces and less pieces all together. 
+
+The most challenging design problem was coming to terms with the large exploit in my game, being able to use one platform and simply carry the ball across the screen. I didn’t know how to effectively get rid of that exploit with the game I’d made. So instead I designed later levels around that exploit, making it a core strategy in solving each puzzle. 
+
+
 **McKay**
 * Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
