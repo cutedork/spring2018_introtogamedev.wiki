@@ -53,4 +53,4 @@ One of the most challenging design problems I had was developing the trajectory 
 **Logan**
 * Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
-* github: https://github.com/salty58/Tetris-Thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
