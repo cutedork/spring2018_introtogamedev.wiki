@@ -49,3 +49,8 @@ The most challenging design problem was trying to get the camera to work the way
 The design goals of my game were to create a fun, bite-sized game that could be digestible for players of all ages. I wanted to create something very accessible, and I feel like I have done that with Bounce Adventure. the controls are simple, the concept is straight-forward, and it is very easy to pick up and play. I've had a few friends tell me that my game would feel right at home on a smart device, and that has got me thinking about developing for mobile platforms. The idea seems fun!
 
 One of the most challenging design problems I had was developing the trajectory line for the player. This was an idea I knew I had to implement since day one, yet I consistently had trouble with it. at first, I was intimidated by the prospect because I had to use a line renderer, a component in Unity I had never touched in the past. Secondly, this feature would require a lot of code, so I was already even more scared. However, after a veyr long and winding development process, Chris helped me to implement the feature into Bounce Adventure. I felt like accomplishing that was a huge goal for me.
+
+**Logan**
+* Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* github: https://github.com/salty58/Tetris-Thing
