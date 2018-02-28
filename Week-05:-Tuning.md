@@ -54,3 +54,12 @@ One of the most challenging design problems I had was developing the trajectory 
 * Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subway-killer
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Github repo: https://github.com/linzaiyun/subway-
+
+My design goal is to create a simple but challenging game like "Flappy bird" which player competing for the highest record. In my prototype, the game is easy to control and learn, using really simple control method. WASD to move, space to kick. But the game is also challenging, there are many threat in the game that can make player lose the game, such as the revenge of target, killing of civilian. And there is a score system, to allow player keep tracking their score. Right not the prototype is approaching to my goal. However, there are two things are not good enough. First is the difficulty, it is too easy. Second is the score system still needs tuning. 
+
+The most challenging part is coding. The first week is the toughest week, I just use a whole day to script the controller of player. After that day, everything becomes easier and easier. I kind of get the basic logic of coding in unity. But still is hard. Especially when you have to many code that are interrelated, there are always bugs and logic become really confusing. 
