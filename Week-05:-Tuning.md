@@ -17,7 +17,7 @@ Next Wednesday, you will be giving presentations (somewhat more formal check-ins
 
 Please make sure your Github and project backlog are up to date. 
 
-** Tina **
+**Tina**
 * Project: https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * Github: https://github.com/JingtianZong/Coin-Madness
