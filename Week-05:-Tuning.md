@@ -22,3 +22,9 @@ Please make sure your Github and project backlog are up to date.
 * Backlog: https://trello.com/b/hX5VrWMv/coin-madness
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ren**
+* Itch.io: https://kreetin7.itch.io/lexs-project-milestone-1
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rengamelog.tumblr.com/
