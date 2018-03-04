@@ -90,7 +90,7 @@ The most challenging part is coding. The first week is the toughest week, I just
 * Github: https://github.com/ArthurCampbell/New-Music-Game
 
 **Stin**
-Backlog: https://trello.com/b/LmxlJy0s/hourglass
-Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
-Github: https://github.com/kel454/HourglassCollapseGame
-Devlog:https://hourglasscollapsegame.tumblr.com/
+* Backlog: https://trello.com/b/LmxlJy0s/hourglass
+* Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
+* Github: https://github.com/kel454/HourglassCollapseGame
+* Devlog:https://hourglasscollapsegame.tumblr.com/
