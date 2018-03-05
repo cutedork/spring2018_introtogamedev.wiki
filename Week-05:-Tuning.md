@@ -94,3 +94,8 @@ The most challenging part is coding. The first week is the toughest week, I just
 * Itch.io: https://crowvoden.itch.io/hcmilestone1
 * Github: https://github.com/kel454/HourglassCollapseGame
 * Devlog:https://hourglasscollapsegame.tumblr.com/
+
+* My ultimate design goal is to create great art that tells a compelling narrative! I’m not there yet, obviously, but I’m proud of what I’ve created so far. I have finished all the initial sketches and weaved some interesting puzzles and interactables into the story. I initially planned to have 3 puzzles and ended making 4 as well as 2 interactables. I’m still worried if the puzzles feel natural in the story and about finishing all the art within the deadline.
+What was the most challenging design problem you encountered while making this gameplay prototype?
+
+*My most difficult challenge was figuring how to script what I wanted to do, and then making those scripts work. To combat this struggle, I used the internet as a resource as well as asked my friends to help me solve errors. It was also quite difficult to think up puzzles to weave into my story, but I eventually worked out potential puzzle designs to implement. Lastly, the chronic issue of time management plagued me as usual. I worked with others and just forced myself to be consistent, and the fact that I enjoy working on my game helped lessen my procrastination.
