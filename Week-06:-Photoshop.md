@@ -1,0 +1,6 @@
+### Homework (due Wednesday 3/7): 
+1. Upload mock-ups to your devlog OR post them to the slack (general channel), if you don't have a devlog for your game. 
+2. Upload a web build of your game (with art assets) to your itch.io account before class.
+3. Update project backlog. 
+4. Update Github repo. 
+5. Install Adobe Audition. 
