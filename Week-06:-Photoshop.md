@@ -3,4 +3,4 @@
 2. Upload a web build of your game (with art assets) to your itch.io account before class.
 3. Update project backlog. 
 4. Update Github repo. 
-5. Install Adobe Audition. 
+**5. Install Adobe Audition. **
