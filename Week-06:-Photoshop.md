@@ -7,6 +7,6 @@
 
 **Tina**
 
-* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
