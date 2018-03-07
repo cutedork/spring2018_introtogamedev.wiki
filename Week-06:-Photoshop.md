@@ -21,3 +21,6 @@
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
 * Itch.io: https://she-minty.itch.io/herbert-prototype
 * Github repo: https://github.com/azh225/herbertprototype
+
+**Arthur**
+* Itch.io: https://applecranberry.itch.io/ozostheme
