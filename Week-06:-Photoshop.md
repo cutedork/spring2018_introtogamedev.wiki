@@ -4,3 +4,9 @@
 3. Update project backlog. 
 4. Update Github repo. 
 5. **Install Adobe Audition.**
+
+**Tina**
+
+* Backlog: https://trello.com/b/hX5VrWMv/coin-madness
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
