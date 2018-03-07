@@ -24,6 +24,8 @@
 
 **Arthur**
 * Itch.io: https://applecranberry.itch.io/ozostheme
+* Github: https://github.com/ArthurCampbell/New-Music-Game
+* Backlog: https://trello.com/b/F3MXAj1h/intro-dev-music-game
 
 **Isiah**
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
