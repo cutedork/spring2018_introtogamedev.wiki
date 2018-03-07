@@ -16,3 +16,8 @@
 * Itch.io: https://kreetin7.itch.io/lexs-path-art-prototype
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog:  https://rengamelog.tumblr.com/
+
+**Ajali**
+* Backlog: https://trello.com/b/elptOODk/herberts-shinies
+* Itch.io: https://she-minty.itch.io/herbert-prototype
+* Github repo: https://github.com/azh225/herbertprototype
