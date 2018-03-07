@@ -24,3 +24,8 @@
 
 **Arthur**
 * Itch.io: https://applecranberry.itch.io/ozostheme
+
+**Isiah**
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Itch.io: https://zayzizzurp.itch.io/milestone-1-gameplay-prototype
+* Github repo: https://github.com/ZayZizzurp/BounceAdventure
