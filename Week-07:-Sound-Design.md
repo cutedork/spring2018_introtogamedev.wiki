@@ -4,7 +4,7 @@
 2. Update project backlog.
 3. Update Github repo. 
 
-Make sure to have: 
-*most* of their art implemented in your build. 
-some sfx in your build.  
+### Make sure to have: 
+* ***most*** of your art implemented in your build. 
+* some sfx in your build.  
 
