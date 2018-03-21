@@ -11,6 +11,6 @@
 
 **Tina**
 * Itch.io: https://phantomj.itch.io/visualaudio1
-* https://trello.com/b/qOcB2GBx/coin-madness-art
-* devlog:
-* backlog:
+* Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
