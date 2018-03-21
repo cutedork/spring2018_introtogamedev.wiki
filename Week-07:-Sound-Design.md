@@ -8,3 +8,9 @@
 * ***most*** of your art implemented in your build. 
 * some sfx in your build.  
 
+
+**Tina**
+* Itch.io: https://phantomj.itch.io/visualaudio1
+* https://trello.com/b/qOcB2GBx/coin-madness-art
+* devlog:
+* backlog:
