@@ -19,4 +19,4 @@
 * Itch.io: https://kreetin7.itch.io/lexs-path-art-prototype-2
 * Backlog: https://trello.com/
 * Github repo: https://github.com/kreetin7/Lex-Path
-* Devlog: http://rengamelog.tumblr.com
+* Devlog: https://rengamelog.tumblr.com
