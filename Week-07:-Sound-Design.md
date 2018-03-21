@@ -20,3 +20,8 @@
 * Backlog: https://trello.com/
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com
+
+**Isiah**
+* Itch.io: https://zayzizzurp.itch.io/bounce-adventure-v06-audiovisual-beginnings
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Github repo: https://github.com/ZayZizzurp/BounceAdventure
