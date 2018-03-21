@@ -25,3 +25,8 @@
 * Itch.io: https://zayzizzurp.itch.io/bounce-adventure-v06-audiovisual-beginnings
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github repo: https://github.com/ZayZizzurp/BounceAdventure
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subway-killer
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Github repo: https://github.com/linzaiyun/subway-
