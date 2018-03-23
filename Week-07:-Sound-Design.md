@@ -30,3 +30,8 @@
 * Itch.io: https://linzaiyun.itch.io/subway-killer
 * Backlog: https://trello.com/b/vk59alf1/subwaykiller
 * Github repo: https://github.com/linzaiyun/subway-
+
+**Logan**
+* Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github repo: https://github.com/salty58/Tetris-Thing
