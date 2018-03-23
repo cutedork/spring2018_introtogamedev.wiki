@@ -41,3 +41,8 @@
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
 * Github repo: https://github.com/apollo2ares/learnbydoing
 * Devlog: http://mckaygiller.tumblr.com/
+
+**Ajali**
+* Itch.io: https://she-minty.itch.io/herbert-prototype
+* Backlog: https://trello.com/b/elptOODk/herberts-shinies
+* Github repo: https://github.com/azh225/herbertprototype
