@@ -35,3 +35,9 @@
 * Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github repo: https://github.com/salty58/Tetris-Thing
+
+**McKay**
+* Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-week-7
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Github repo: https://github.com/apollo2ares/learnbydoing
+* Devlog: http://mckaygiller.tumblr.com/
