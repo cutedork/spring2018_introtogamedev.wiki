@@ -46,3 +46,9 @@
 * Itch.io: https://she-minty.itch.io/herbert-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
 * Github repo: https://github.com/azh225/herbertprototype
+
+**Stin**
+* Itch.io: https://crowvoden.itch.io/hourglasscollapseprototype
+* Backlog: https://trello.com/b/LmxlJy0s/hourglass
+* Github: https://github.com/kel454/HourglassCollapseGame
+* Devlog: https://hourglasscollapsegame.tumblr.com/
