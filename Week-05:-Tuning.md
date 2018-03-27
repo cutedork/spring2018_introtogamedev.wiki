@@ -1,4 +1,4 @@
-### MILESTONE #1 DELIVERABLES (Due by class next Wednesday 3/28) 
+### MILESTONE #1 DELIVERABLES (Due by class next Wednesday 2/28) 
 
 Create a new itch.io project (call it Milestone #1 Gameplay Prototype) and make sure it includes the following: 
 
