@@ -4,4 +4,9 @@
 2. Update project backlog.
 3. Update Github repo.
 
-https://phantomj.itch.io/audiovisual
+**Tina**
+
+* Itch.io: https://phantomj.itch.io/audiovisual
+* Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
