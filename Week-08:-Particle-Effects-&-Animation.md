@@ -28,4 +28,4 @@
 
 * Itch.io: https://she-minty.itch.io/herbert-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
-* Github Repo: 
+* Github Repo: https://github.com/azh225/herbertprototype
