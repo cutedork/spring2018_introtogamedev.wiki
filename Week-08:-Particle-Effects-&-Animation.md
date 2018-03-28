@@ -23,3 +23,9 @@
 * Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**Ajali** 
+
+* Itch.io: https://she-minty.itch.io/herbert-prototype
+* Backlog: https://trello.com/b/elptOODk/herberts-shinies
+* Github Repo: 
