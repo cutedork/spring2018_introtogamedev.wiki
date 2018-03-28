@@ -35,3 +35,6 @@
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
 * Github Repo: https://github.com/apollo2ares/learnbydoing
 * Devlog: https://mckaygiller.tumblr.com/
+
+**Arthur**
+* Itch.io https://applecranberry.itch.io/ozostheme
