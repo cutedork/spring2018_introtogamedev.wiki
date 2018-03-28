@@ -17,3 +17,9 @@
 * Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com
+
+**Logan**
+
+* Itch.io: https://salty68.itch.io/milestone-1-gameplay-prototypes
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
