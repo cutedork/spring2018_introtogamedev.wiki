@@ -29,3 +29,9 @@
 * Itch.io: https://she-minty.itch.io/herbert-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
 * Github Repo: https://github.com/azh225/herbertprototype
+
+**McKay**
+* Itch.io: https://mckaygiller.itch.io/kids-learn-by-week-8
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Github Repo: https://github.com/apollo2ares/learnbydoing
+* Devlog: https://mckaygiller.tumblr.com/
