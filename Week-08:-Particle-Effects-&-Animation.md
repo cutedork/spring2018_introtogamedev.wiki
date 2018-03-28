@@ -10,3 +10,10 @@
 * Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ren** 
+
+* Itch.io: https://kreetin7.itch.io/lexs-path-audio-auditions-prototype
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rengamelog.tumblr.com
