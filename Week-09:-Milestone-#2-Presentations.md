@@ -7,7 +7,7 @@ Create a *new* itch.io project (call it Milestone #2 Audiovisual Prototype) and 
 4. 2-4 **UPDATED** screenshots (or gifs!) of your game
 5. How to play / instructions
 
-_*** I noticed some of you continued updating your weekly builds to the milestone #1 gameplay prototype--please keep the milestone pages **separate** from the itch.io build you update weekly and show in class. _
+_I noticed some of you continued updating your weekly builds to the milestone #1 gameplay prototype--please keep the milestone pages **separate** from the itch.io build you update weekly and show in class._
 
 # Also include your answers to the following questions (around 100 words per response):
 
