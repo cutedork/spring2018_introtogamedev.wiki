@@ -9,7 +9,7 @@ Create a **new** itch.io project (call it Milestone #2 Audiovisual Prototype) an
 
 _I noticed some of you continued updating your weekly builds to the milestone #1 gameplay prototype--please keep the milestone pages **separate** from the itch.io build you update weekly and show in class._
 
-## Also include your answers to the following questions (around 100 words per response):
+### Also include your answers to the following questions (around 100 words per response):
 
 6. **How did you arrive with this particular visual (and audio) style for the game?** _Add reference photos in your response._ 
 7. **What does this style contribute to the gameplay?** _Include before / after screenshots in your response (your game before audiovisual phase + your game after audiovisual phase)._
