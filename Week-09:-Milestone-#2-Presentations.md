@@ -1,0 +1,27 @@
+## MILESTONE #2 DELIVERABLES (Due by class next Wednesday 4/4)
+Create a *new* itch.io project (call it Milestone #2 Audiovisual Prototype) and make sure it includes the following:
+
+1. Project name (like an actual title for your game... y_**ou might have to change it to fit more with your updated visual + audio theme!**_)
+2. A 100 word elevator pitch / description of the game
+3. An **UPDATED** gameplay video
+4. 2-4 **UPDATED** screenshots (or gifs!) of your game
+5. How to play / instructions
+
+_*** I noticed some of you continued updating your weekly builds to the milestone #1 gameplay prototype--please keep the milestone pages **separate** from the itch.io build you update weekly and show in class. _
+
+# Also include your answers to the following questions (around 100 words per response):
+
+6. **How did you arrive with this particular visual (and audio) style for the game?** _Add reference photos in your response._ 
+7. **What does this style contribute to the gameplay?** _Include before / after screenshots in your response (your game before audiovisual phase + your game after audiovisual phase)._
+8. **What was the most challenging aspect of the audiovisual phase for you?**
+
+Next Wednesday, you will be giving presentations (somewhat more formal check-ins).
+
+Since github is not great at letting you upload images to the wiki, just make sure your itch.io page includes responses 6, 7, and 8. 
+
+These two projects are good examples of formatting your response: 
+
+https://mejg.itch.io/milestone-1
+https://phantomj.itch.io/milestone-1-gameplay-prototype
+ 
+Finally, make sure your Github and project backlog are up to date.
