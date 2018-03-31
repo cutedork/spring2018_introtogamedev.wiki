@@ -22,6 +22,7 @@ Since github is not great at letting you upload images to the wiki, just make su
 These two projects are good examples of formatting your response: 
 
 https://mejg.itch.io/milestone-1
+
 https://phantomj.itch.io/milestone-1-gameplay-prototype
  
-Finally, make sure your Github and project backlog are up to date.
+### Make sure your Github and project backlog are up to date.
