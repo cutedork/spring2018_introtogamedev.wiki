@@ -19,7 +19,7 @@ Next Wednesday, you will be giving presentations (somewhat more formal check-ins
 
 Since github is not great at letting you upload images to the wiki, just make sure your itch.io page includes responses 6, 7, and 8. 
 
-These two projects are good examples of formatting your response: 
+These two projects are good examples of formatting your deliverables: 
 
 https://mejg.itch.io/milestone-1
 
