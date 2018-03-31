@@ -1,5 +1,5 @@
 ## MILESTONE #2 DELIVERABLES (Due by class next Wednesday 4/4)
-Create a *new* itch.io project (call it Milestone #2 Audiovisual Prototype) and make sure it includes the following:
+Create a **new** itch.io project (call it Milestone #2 Audiovisual Prototype) and make sure it includes the following:
 
 1. Project name (like an actual title for your game... _**you might have to change it to fit more with your updated visual + audio theme!**_)
 2. A 100 word elevator pitch / description of the game
