@@ -29,6 +29,8 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 
 ## Milestone #2 Audiovisual Prototypes Grading Breakdown: 
 **Communication**: Does the audiovisual design convey the rules of play and state the game to the player? 
+
 **Creativity**: Does the game have an innovative and distinct audiovisual style? Do the aesthetics mesh with the gameplay and support it? 
+
 **Consistency**: Do the visual elements combine to establish a consistent visual style? Do the sound effects fit together into a cohesive sonic mix? 
 
