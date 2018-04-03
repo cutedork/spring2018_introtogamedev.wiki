@@ -1,4 +1,4 @@
-Homework (due Wednesday 4/11):
+## Homework (due Wednesday 4/11):
 1. Create a task list for final polish phase: 
 
 Most of you will have to include the minimum: 
