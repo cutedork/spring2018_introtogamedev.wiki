@@ -1,16 +1,16 @@
 ## Homework (due Wednesday 4/11):
-1. Create a task list for final polish phase: 
+### 1. Create a task list for final polish phase: 
 
-Most of you will have to include the minimum: 
+Most of you will have to include the minimum:
+ 
 * tutorial 
 * title screen
 * end screen / win screen / game over screen(s)  
 * audiovisual feedback aka JUICE!!!!! (we will cover this next week) 
 * main menu / level select 
 
-Depending on how well you did with your gameplay prototype vs audiovisual prototype, some of you may have to focus your polish phase on more gameplay & game design stuff (like additional levels).. while others of you may have to focus on the art & audio aspects of your game. 
+_Depending on how well you did with your gameplay prototype vs audiovisual prototype, some of you may have to focus your polish phase on more gameplay & game design stuff (like additional levels).. while others of you may have to focus on the art & audio aspects of your game._ 
   
-2. 
-Upload a web build of your game (with art assets) to your itch.io account before class.
-2. Update project backlog.
-3. Update Github repo.
+### 2. Upload a web build of your game with a temporary tutorial screen to your itch.io account before class.
+### 3. Update project backlog.
+### 4. Update Github repo.
