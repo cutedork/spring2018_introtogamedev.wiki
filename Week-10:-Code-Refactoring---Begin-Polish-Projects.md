@@ -4,8 +4,11 @@ Homework (due Wednesday 4/11):
 Most of you will have to include the minimum: 
 * tutorial 
 * title screen
-* end screen / game over screen 
-* 
+* end screen / win screen / game over screen(s)  
+* audiovisual feedback aka JUICE!!!!! (we will cover this next week) 
+* main menu / level select 
+
+Depending on your gameplay prototype vs audiovisual prototype, some of you may have to focus your polish phase on more gameplay / game design stuff (like additional levels).. and others of you may have to focus on the art & audio aspects of your game. 
   
 2. 
 Upload a web build of your game (with art assets) to your itch.io account before class.
