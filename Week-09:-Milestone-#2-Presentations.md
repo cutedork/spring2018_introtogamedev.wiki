@@ -45,3 +45,5 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Itch.io: https://zayzizzurp.itch.io/bounces-adventure-milestone-2-audiovisual-prototype
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github:  https://github.com/ZayZizzurp/BounceAdventure
+
+https://phantomj.itch.io/milestone2
