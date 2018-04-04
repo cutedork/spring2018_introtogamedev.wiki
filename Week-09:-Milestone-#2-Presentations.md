@@ -37,6 +37,11 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 **McKay**
 * Itch.io: https://mckaygiller.itch.io/kids-learn-by-doing-audiovisual-update
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
-* Devlog: https://mckaygiller.tumblr.com/
-* Github: https://github.com/apollo2ares/learnbydoing
+* Devlog:  https://mckaygiller.tumblr.com/
+* Github:  https://github.com/apollo2ares/learnbydoing
 * Answers: https://mckaygiller.tumblr.com/post/172578465626/answering-some-questions
+
+**Isiah**
+* Itch.io: https://zayzizzurp.itch.io/bounces-adventure-milestone-2-audiovisual-prototype
+* Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Github:  https://github.com/ZayZizzurp/BounceAdventure
