@@ -56,3 +56,9 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Itch.io: https://mejg.itch.io/milestone-2
 * Backlog: https://trello.com/b/xYV5T8vG/noodle-run
 * Github: https://github.com/mejg/Noodle-Olympics
+
+**Ren** 
+* Itch.io: https://kreetin7.itch.io/lexs-path-milestone-2
+* Backlog:https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github Repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rengamelog.tumblr.com 
