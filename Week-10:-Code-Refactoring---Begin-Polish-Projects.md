@@ -1,7 +1,9 @@
 [Refactoring Code Examples](https://github.com/cutedork/spring2018_introtogamedev/blob/master/RefactoringExamples.cs)
 
 [Zach Gage: Designing For Problem Solvers](https://vimeo.com/125164272)
+
 [His Slides](http://stfj.net/DesigningForProblem-Solvers/)
+
 ## Homework (due Wednesday 4/11):
 ### 1. Create a task list for final polish phase: 
 
