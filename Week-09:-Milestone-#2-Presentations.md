@@ -51,3 +51,8 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Jeremy**
+* Itch.io: https://mejg.itch.io/milestone-2
+* Backlog: https://trello.com/b/xYV5T8vG/noodle-run
+* Github: https://github.com/mejg/Noodle-Olympics
