@@ -62,3 +62,8 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Backlog:https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Github Repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com 
+
+**Zaiyun** 
+* Itch.io: https://linzaiyun.itch.io/subwaykillermilestone2
+* Backlog:https://trello.com/b/vk59alf1/subwaykiller
+* Github Repo: https://github.com/linzaiyun/subway-
