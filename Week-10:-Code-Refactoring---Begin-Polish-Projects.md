@@ -5,7 +5,7 @@
 ## Homework (due Wednesday 4/11):
 ### 1. Create a task list for final polish phase: 
 
-Most of you will have to include the minimum:
+Most of you will need to include the minimum:
  
 * tutorial 
 * title screen
