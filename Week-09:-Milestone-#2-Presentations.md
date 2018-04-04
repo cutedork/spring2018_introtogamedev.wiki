@@ -77,3 +77,6 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Itchi.io: https://she-minty.itch.io/milestone-2-audiovisual-prototype
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
 * Github Repo: https://github.com/azh225/herbertprototype
+
+**Arthur**
+* Itch.io: https://applecranberry.itch.io/ozostheme
