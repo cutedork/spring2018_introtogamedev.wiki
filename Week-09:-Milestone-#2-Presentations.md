@@ -46,4 +46,8 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github:  https://github.com/ZayZizzurp/BounceAdventure
 
-https://phantomj.itch.io/milestone2
+**Tina**
+* Itch.io: https://phantomj.itch.io/milestone2
+* Backlog: https://trello.com/b/qOcB2GBx/coin-madness-art
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
