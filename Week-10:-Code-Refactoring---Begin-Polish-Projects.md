@@ -13,7 +13,7 @@ Most of you will need to include the minimum:
 * audiovisual feedback aka JUICE!!!!! (we will cover this next week) 
 * main menu / level select 
 
-_Depending on how well you did with your gameplay & audiovisual prototypes, some of you may have to focus your polish phase on more gameplay & game design stuff (like additional levels).. while others of you may have to focus on the art & audio aspects of your game._ 
+_Depending on how well you did with your gameplay & audiovisual prototypes, some of you may have to focus your polish phase more on gameplay & game design stuff (like additional levels) while others of you may have to focus on the art & audio aspects of your game._ 
   
 ### 2. Upload a web build of your game with a temporary tutorial screen to your itch.io account before class.
 ### 3. Update project backlog.
