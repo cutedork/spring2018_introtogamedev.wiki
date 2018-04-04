@@ -67,3 +67,8 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 * Itch.io: https://linzaiyun.itch.io/subwaykillermilestone2
 * Backlog:https://trello.com/b/vk59alf1/subwaykiller
 * Github Repo: https://github.com/linzaiyun/subway-
+
+**Logan**
+* Itch.io: https://salty68.itch.io/game
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
