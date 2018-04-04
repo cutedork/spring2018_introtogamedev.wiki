@@ -14,6 +14,7 @@ Most of you will need to include the minimum:
 * end screen / win screen / game over screen(s)  
 * audiovisual feedback aka JUICE!!!!! (we will cover this next week) 
 * main menu / level select 
+* code refactoring
 
 _Depending on how well you did with your gameplay & audiovisual prototypes, some of you may have to focus your polish phase more on gameplay & game design stuff (like additional levels) while others of you may have to focus on the art & audio aspects of your game._ 
   
