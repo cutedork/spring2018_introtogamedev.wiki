@@ -80,5 +80,5 @@ https://phantomj.itch.io/milestone-1-gameplay-prototype
 
 **Arthur**
 * Itch.io: https://applecranberry.itch.io/ozostheme
-* Trello: 
+* Trello: https://trello.com/b/F3MXAj1h/intro-dev-music-game
 * Github: https://github.com/ArthurCampbell/New-Music-Game
