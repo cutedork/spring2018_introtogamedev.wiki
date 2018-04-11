@@ -33,3 +33,10 @@ _Depending on how well you did with your gameplay & audiovisual prototypes, some
 * Itch.io: https://salty68.itch.io/tetris-thing
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**Tina**
+
+* Itch.io: https://phantomj.itch.io/milestone2
+* Backlog: https://trello.com/b/XFeCdx4x/coin-forest-polish
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
