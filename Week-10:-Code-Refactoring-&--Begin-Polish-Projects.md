@@ -28,3 +28,8 @@ _Depending on how well you did with your gameplay & audiovisual prototypes, some
 * Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Github Repo: https://github.com/kreetin7/Lex-Path
 * Devlog: https://rengamelog.tumblr.com
+
+**Logan**
+* Itch.io: https://salty68.itch.io/tetris-thing
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
