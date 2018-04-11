@@ -22,3 +22,9 @@ _Depending on how well you did with your gameplay & audiovisual prototypes, some
 ### 2. Upload a web build of your game with a **temporary tutorial screen** to your itch.io account before class.
 ### 3. Update project backlog.
 ### 4. Update Github repo.
+
+**Ren** 
+* Itch.io: https://kreetin7.itch.io/lexs-path-polishing
+* Backlog: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
+* Github Repo: https://github.com/kreetin7/Lex-Path
+* Devlog: https://rengamelog.tumblr.com
