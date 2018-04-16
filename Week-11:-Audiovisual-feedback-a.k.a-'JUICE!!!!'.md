@@ -4,7 +4,7 @@
 
 ## Homework (due Wednesday 4/18):
 
-_Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class beta test of final projects this week. _
+Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class beta test of final projects this week. Make sure you add juice to your game!!! 
 
 1. Upload a web build of your game with a temporary tutorial screen to your itch.io account before class.
 3. Update project backlog.
