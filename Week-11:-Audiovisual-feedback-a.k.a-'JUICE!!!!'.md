@@ -28,3 +28,8 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 * Itch.io: https://zayzizzurp.itch.io/bounce-adventure-12-some-juice-more-coming-soon-
 * Trello:  https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 * Github:  https://github.com/ZayZizzurp/BounceAdventure
+
+**Logan**
+* Itch.io: https://salty68.itch.io/tetris-thing
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
