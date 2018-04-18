@@ -39,3 +39,7 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 * Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
 * Devlog: https://mckaygiller.tumblr.com/
 * Github: https://github.com/apollo2ares/learnbydoing
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subwaykillermilestone2
+* Backlog: https://trello.com/b/vk59alf1/subwaykiller
