@@ -9,3 +9,10 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 1. Upload a web build of your game with a temporary tutorial screen to your itch.io account before class.
 3. Update project backlog.
 4. Update Github repo.
+
+**Tina**
+
+* Itch.io: https://phantomj.itch.io/coin-forest-polish
+* Backlog: https://trello.com/b/XFeCdx4x/coin-forest-polish
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
