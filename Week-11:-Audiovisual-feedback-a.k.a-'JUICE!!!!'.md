@@ -33,3 +33,9 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 * Itch.io: https://salty68.itch.io/tetris-thing
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**McKay**
+* Itch.io: https://mckaygiller.itch.io/siobhans-notebook
+* Backlog: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Devlog: https://mckaygiller.tumblr.com/
+* Github: https://github.com/apollo2ares/learnbydoing
