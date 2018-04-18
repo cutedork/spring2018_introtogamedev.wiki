@@ -43,6 +43,8 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 **Zaiyun**
 * Itch.io: https://linzaiyun.itch.io/subwaykillermilestone2
 * Backlog: https://trello.com/b/vk59alf1/subwaykiller
+* Github: https://github.com/linzaiyun/subway-
+
 
 **Jeremy**
 * Itch: https://mejg.itch.io/milestone-2
