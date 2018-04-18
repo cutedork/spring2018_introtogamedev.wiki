@@ -23,3 +23,8 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 * Backlog: https://trello.com/
 * Github repo: https://github.com/kreetin7/Lex-Path
 * Devlog: http://rengamelog.tumblr.com 
+
+***Isiah***
+* Itch.io: https://zayzizzurp.itch.io/bounce-adventure-12-some-juice-more-coming-soon-
+* Trello:  https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+* Github:  https://github.com/ZayZizzurp/BounceAdventure
