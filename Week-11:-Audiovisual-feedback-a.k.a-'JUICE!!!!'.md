@@ -16,3 +16,10 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 * Backlog: https://trello.com/b/XFeCdx4x/coin-forest-polish
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ren** 
+
+* Itch.io: https://kreetin7.itch.io/lexs-path-juice-3
+* Backlog: https://trello.com/
+* Github repo: https://github.com/kreetin7/Lex-Path
+* Devlog: http://rengamelog.tumblr.com 
