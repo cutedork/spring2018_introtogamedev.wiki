@@ -49,3 +49,8 @@ Final projects are due next week (Wednesday 4/25)!!!!! We will have in-class bet
 **Jeremy**
 * Itch: https://mejg.itch.io/milestone-2
 * Trello: https://trello.com/b/xYV5T8vG/noodle-run
+
+**Arthur**
+* Itch.io: https://applecranberry.itch.io/ozostheme
+* Trello: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+* Github: https://github.com/ArthurCampbell/New-Music-Game
