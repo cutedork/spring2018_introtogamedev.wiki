@@ -2,7 +2,7 @@
 
 Final polish phase means: finishing the audiovisual aspects, debugging & balancing gameplay, building a complete set of levels and environments, and completing the menu or UI. 
 
-**The final project will be worth 20 points instead of 10. **
+**The final project will be worth 20 points instead of 10.**
 
 Create a new itch.io project (call it Milestone #3 Final Polish) and make sure it includes the following:
 
