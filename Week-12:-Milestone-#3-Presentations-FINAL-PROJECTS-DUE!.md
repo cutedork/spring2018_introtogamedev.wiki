@@ -8,15 +8,15 @@ Create a new itch.io project (call it Milestone #3 Final Polish) and make sure i
 
 1. Project name 
 2. 100-word elevator pitch / description 
-3. UPDATED gameplay video…feel free to make a trailer if you want to! 
-4. 2-4 UPDATED screenshots (preferably gifs) of your game 
+3. **UPDATED** gameplay video…feel free to make a trailer if you want to! 
+4. 2-4 **UPDATED** screenshots (preferably gifs) of your game 
 5. How to play / instructions if you didn’t get a chance to add them to your game 
 
 Include your responses to the following questions (around 100 words per response): 
  
-**6. If you had to retake this course and do it all again, what would you have done differently the second time?
-**8. Would you expand this game or continue working on this game in the future? Why or why not?  **
-**9. In terms of process, has making this particular game changed how you approach making games in general? **
+6. **If you had to retake this course and do it all again, what would you have done differently the second time?**
+7. **Would you expand this game or continue working on this game in the future? Why or why not?**
+8. **In terms of process, has making this particular game changed how you approach making games in general?**
 
 ## Milestone #3 Final Polished Game Grading Breakdown: 
 **Polish**: Does the game show attention to detail in eliminating audiovisual flaws, areas of confusion for the player, and a general sense of being “finished”? 
