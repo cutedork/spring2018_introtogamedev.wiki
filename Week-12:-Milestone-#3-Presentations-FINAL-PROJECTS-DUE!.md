@@ -56,3 +56,8 @@ Overall, this game has really affected how I make games in general. As I've ment
 * Itch.io: https://mejg.itch.io/noodleolympics
 * Github: https://github.com/mejg/Noodle-Olympics
 * Trello: https://trello.com/b/xYV5T8vG/noodle-run
+
+**Zaiyun**
+* Itch.io: https://linzaiyun.itch.io/subwaykiller-milestone-3-
+* Github: https://github.com/linzaiyun/spring2018_introtogamedev
+* Trello: https://trello.com/b/vk59alf1/subwaykiller
