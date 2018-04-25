@@ -51,3 +51,8 @@ Maybe, but I wouldn't change a lot. I would make small changes, like adding more
 **In terms of process, has making this particular game changed how you approach making games in general?**
 
 Overall, this game has really affected how I make games in general. As I've mentioned before, I tried to focus on two aspects of game design that I typically ignore: the art and narrative. It was a great experience, and taught me a lot about how to work on those two aspects. The way I went about the whole process was unique for me, and figuring out deadlines and reaching attainable goals every week was great.
+
+**Jeremy**
+* Itch.io: https://mejg.itch.io/noodleolympics
+* Github: https://github.com/mejg/Noodle-Olympics
+* Trello: https://trello.com/b/xYV5T8vG/noodle-run
