@@ -78,3 +78,8 @@ Overall, this game has really affected how I make games in general. As I've ment
 * Itch.io: https://salty68.itch.io/milestone-3-final-polish
 * Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
 * Github Repo: https://github.com/salty58/Tetris-Thing
+
+**Isiah**
+*Itch.io: https://zayzizzurp.itch.io/bounces-adventure-
+*Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
+*Github:  https://github.com/ZayZizzurp/BounceAdventure
