@@ -73,3 +73,8 @@ Overall, this game has really affected how I make games in general. As I've ment
 * Itch.io: https://she-minty.itch.io/milestone-3
 * Backlog: https://trello.com/b/elptOODk/herberts-shinies
 * Github repo: https://github.com/azh225/herbertprototype
+
+**Logan**
+* Itch.io: https://salty68.itch.io/milestone-3-final-polish
+* Backlog: https://trello.com/b/XVvkeaya/weird-tetris-platformer-thing
+* Github Repo: https://github.com/salty58/Tetris-Thing
