@@ -68,3 +68,8 @@ Overall, this game has really affected how I make games in general. As I've ment
 * Backlog: https://trello.com/b/XFeCdx4x/coin-forest-polish
 * Github repo: https://github.com/JingtianZong/Coin-Madness
 * Devlog: https://www.tumblr.com/blog/tinagamedevelopment
+
+**Ajali**
+* Itch.io: https://she-minty.itch.io/milestone-3
+* Backlog: https://trello.com/b/elptOODk/herberts-shinies
+* Github repo: https://github.com/azh225/herbertprototype
