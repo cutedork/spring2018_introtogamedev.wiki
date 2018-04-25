@@ -33,4 +33,21 @@ Include your responses to the following questions (around 100 words per response
 * Trello: https://trello.com/b/FUvyymXD/lexs-path-game-backlog
 * Devlog: https://rengamelog.tumblr.com
 
+**McKay**
+* Itch.io: https://mckaygiller.itch.io/siobhans-notebook-final
+* Github: https://github.com/apollo2ares/learnbydoing
+* Trello: https://trello.com/b/LkhOWRoV/five-year-old-aesthetic
+* Devlog: https://mckaygiller.tumblr.com/
+* Questions:
 
+**If you had to retake this course and do it all again, what would you have done differently the second time?**
+
+Honestly, I'm not sure there's a lot I would have done differently. I think a lot of what took the process so long for me was necessary, and I wouldn't change any of it. There are a few ideas that I wanted to implement but never got to, though I'm not sure I would have the time if we tried again. All in all, I think this process really turned out great and I am so glad I took this class. I'm really proud of the work I've done and how it turned out, and thank you both for all your help!!
+
+**Would you expand this game or continue working on this game in the future? Why or why not?**
+
+Maybe, but I wouldn't change a lot. I would make small changes, like adding more tracks to the music and varying it a bit more or adding background animations. Most of the changes I would make would be polish and tweaks, but all in all I'm very happy with this product. It's actually one of the first times I'm pleased with how the finished product turned out! I think that it could use a tiny bit more polish, but it's prety great overall!
+
+**In terms of process, has making this particular game changed how you approach making games in general?**
+
+Overall, this game has really affected how I make games in general. As I've mentioned before, I tried to focus on two aspects of game design that I typically ignore: the art and narrative. It was a great experience, and taught me a lot about how to work on those two aspects. The way I went about the whole process was unique for me, and figuring out deadlines and reaching attainable goals every week was great.
