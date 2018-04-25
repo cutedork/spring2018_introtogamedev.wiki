@@ -61,3 +61,10 @@ Overall, this game has really affected how I make games in general. As I've ment
 * Itch.io: https://linzaiyun.itch.io/subwaykiller-milestone-3-
 * Github: https://github.com/linzaiyun/spring2018_introtogamedev
 * Trello: https://trello.com/b/vk59alf1/subwaykiller
+
+**Tina**
+
+* Itch.io: https://phantomj.itch.io/finalproject
+* Backlog: https://trello.com/b/XFeCdx4x/coin-forest-polish
+* Github repo: https://github.com/JingtianZong/Coin-Madness
+* Devlog: https://www.tumblr.com/blog/tinagamedevelopment
