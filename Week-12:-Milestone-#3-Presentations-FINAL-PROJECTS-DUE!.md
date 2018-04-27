@@ -83,3 +83,8 @@ Overall, this game has really affected how I make games in general. As I've ment
 *Itch.io: https://zayzizzurp.itch.io/bounces-adventure-
 *Backlog: https://trello.com/b/0Ghy0S0I/bounce-adventure-backlog
 *Github:  https://github.com/ZayZizzurp/BounceAdventure
+
+**Arthur**
+* Itch.io: https://applecranberry.itch.io/ozos-theme-final
+* Trello: https://trello.com/b/F3MXAj1h/intro-dev-music-game
+* Github: https://github.com/ArthurCampbell/New-Music-Game
