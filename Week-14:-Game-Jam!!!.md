@@ -10,4 +10,4 @@ Post your games here:
 
 **Ren**:https://kreetin7.itch.io/10s-mushrooms
 
-**Zaiyun**:https://itch.io/game/edit/253853
+**Zaiyun**:https://linzaiyun.itch.io/tomatogame
